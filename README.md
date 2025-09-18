@@ -1,5 +1,8 @@
 # 2025-DATA3406-CC04-Group02
 
+Do they show variation in activity levels depending on their sleep/wake times or late-night activity?
+
+
 1. Check the Assignment 2 specification for the contents of the README
 2. Discuss a short list of items for the contents that the group considers
 relevant
