@@ -1,8 +1,8 @@
 # Branch: Niharika
 
-This branch contains my individual work for Assignment 2.
+This branch contains all my individual contributions for Assignment 2.
 
-| Folder / File | Contents |
-|---------------|----------|
-| `Niharika_Individual_Checkpoints/` | Folder containing all Assigment 2 Checkpoints. |
-| `Niharika_Individual_Checkpoints/Checkpoint1-NiharikaChomal-EDA.ipynb` | Jupyter notebook with daily and minute-level step analysis for 3 participants and summary insights. |
+| Folder | Contents | Purpose |
+|--------|---------|--------|
+| **`Niharika_Individual_Checkpoints`** | `Checkpoint1-NiharikaChomal-EDA.ipynb`  | Main Jupyter notebook for Individual Checkpoint 1 |
+| | `Checkpoint1-NiharikaChomal-EDA.html` | HTML export of the notebook for quick browser viewing |
