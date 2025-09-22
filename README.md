@@ -1,7 +1,5 @@
 # 2025-DATA3406-CC04-Group02
 
-# 2025-DATA3406-CC04-Group02
-
 ## Driving Problem
 **Question:** Do they show variation in activity levels depending on their sleep/wake times or late-night activity?  
 **Importance:** Understanding variations in activity helps relate daily behavior to sleep patterns and overall health insights.
