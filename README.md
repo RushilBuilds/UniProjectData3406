@@ -1,23 +1,98 @@
 # 2025-DATA3406-CC04-Group02
 
-Driving problem: Do they show variation in activity levels depending on their sleep/wake times or late-night activity?
+# 2025-DATA3406-CC04-Group02
 
-Team members, roles and personal wiki pages:
+## Driving Problem
+**Question:** Do they show variation in activity levels depending on their sleep/wake times or late-night activity?  
+**Importance:** Understanding variations in activity helps relate daily behavior to sleep patterns and overall health insights.
 
-Tanvi Bangar - 
-Manager
+---
 
-Niharika Chomal - 
-README co-ordinator
+## Team Members, Roles, and Wiki Pages
 
-Aadhya Gulati - 
-Ethics analyst
+| Name | Role | Personal Wiki Page |
+|------|------|------------------|
+| Tanvi Bangar | Manager | [Link] |
+| Niharika Chomal | README Coordinator | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Niharika-Chomal%E2%80%90-Personal-Planning-and-Progress-Page) |
+| Aadhya Gulati | Ethics Analyst | [Link] |
+| Sterling Kwan | Code Reviewer | [Link] |
+| Aishwarya Manivannan | Tracker | [Link] |
+| Rushil Petrus | GitHub Expert | [Link] |
 
-Sterling Kwan - 
-Code reviewer
+---
 
-Aishwarya Manivannan - 
-Tracker
+## Overview and Motivation
+Personal informatics uses individual data from wearable devices (smartwatch, Fitbit, smartphone) to gain insights into physical activity and inactivity.  
+These insights are valuable for **long-term health and wellness** and can also reveal **patterns across a group of people**.  
+Our group analyses such data through **notebooks and visualizations** to answer the driving problem.
 
-Rushil Petrus - 
-Github Expert
+---
+
+## Dataset
+**Source:** Fitbit Fitness Tracker Data (Kaggle, CC0: Public Domain)  
+
+**Files used:**  
+- `dailySteps_merged.csv` – Daily step counts  
+- `hourlySteps_merged.csv` – Hourly step counts  
+- `minuteStepsWide_merged.csv` – Minute-level step counts  
+
+**Dataset Description:**  
+Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit users submitting minute-level data. Variation exists due to device types and individual tracking habits.
+
+---
+
+## Specification / Checklist
+**Main components for this assignment:**  
+1. **README page** – Introduction, team roles, links to individual wiki pages, brief descriptions of notebooks and code.  
+2. **Ethical Analysis** – Stakeholder analysis, data characterisation, privacy considerations, problem relevance.  
+3. **Use of Issues & Wiki** – Document group processes, meeting minutes, links to issues and commits.  
+4. **Group Reflection** – Evaluate team performance, closed-loop communication, adaptations, critique of product notebook.  
+5. **Product Notebook Code** – Full analysis pipeline, literate programming, authorship statements.  
+6. **Results & Answering Driving Question** – Data cleaning, descriptive analytics, visualizations, interpretations.
+
+---
+
+## Ethical Analysis
+**Placeholder:** Link to wiki page for ethical analysis, stakeholder considerations, and data characterisation.
+
+---
+
+## Use of Issues and Wiki for Group Processes
+**Placeholder:** Link to wiki pages documenting:  
+- Work completed by each team member  
+- Meeting minutes with dates, attendees, and Scrum-style updates  
+- Links to associated GitHub Issues  
+
+---
+
+## Group Reflection
+**Placeholder:** Link to wiki page summarizing reflections on group performance:  
+- Planning effectiveness  
+- Adaptation and backup behaviour  
+- Mutual performance monitoring  
+- Closed-loop communication  
+- Critique of product notebook (literate programming, results quality, presentation)
+
+---
+
+## Product Notebook Code
+**Link to Product Notebook(s):** [Insert URL to specific commit]  
+
+**Description:**  
+Notebook performs all steps from data cleaning, exploration, analysis, and visualization to answering the driving question.  
+Includes literate programming, clear headings, reusable functions, and documented assumptions.
+
+---
+
+## Product Notebook Results
+**Pipeline:** Raw data → Cleaned data → Descriptive analytics → Visualizations → Driving question analysis  
+
+**Observations & Visualizations:**  
+- Figures with clear axes, legends, and annotations  
+- Tables summarizing daily and minute-level step counts  
+- Patterns of activity variation linked to sleep/wake cycles  
+
+**Conclusion:**  
+[Placeholder for final answer to the driving problem]
+
+---
