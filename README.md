@@ -1,4 +1,4 @@
-# 2025-DATA3406-CC04-Group02
+# Assignment 2
 
 ## Driving Problem
 **Question:** Do they show variation in activity levels depending on their sleep/wake times or late-night activity?  
