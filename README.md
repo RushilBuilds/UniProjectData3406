@@ -1,6 +1,6 @@
 # Branch: Niharika
 
-This branch contains my individual work for Assignment 2 – Checkpoint 1.
+This branch contains my individual work for Assignment 2.
 
 | Folder / File | Contents |
 |---------------|----------|
