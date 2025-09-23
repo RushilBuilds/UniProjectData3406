@@ -15,7 +15,7 @@
 | Aadhya Gulati | Ethics Analyst | [Link] |
 | Sterling Kwan | Code Reviewer | [Link] |
 | Aishwarya Manivannan | Tracker | [Link] |
-| Rushil Petrus | GitHub Expert | [Link] |
+| Rushil Petrus | GitHub Expert | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Rushil-Petrus-%E2%80%93-Personal-Planning-and-Progress-Page) |
 
 ---
 
