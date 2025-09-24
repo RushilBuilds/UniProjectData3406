@@ -10,11 +10,11 @@
 
 | Name | Role | Personal Wiki Page |
 |------|------|------------------|
-| Tanvi Bangar | Manager | [Link] |
+| Tanvi Bangar | Manager | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Tanvi-Bangar-%E2%80%90-Personal-Planning-and-Progress) |
 | Niharika Chomal | README Coordinator | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Niharika-Chomal%E2%80%90-Personal-Planning-and-Progress-Page) |
 | Aadhya Gulati | Ethics Analyst | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Aadhya-Gulati-%E2%80%90-Personal-Planning-and-Progress) |
 | Sterling Kwan | Code Reviewer | [Link] |(https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Sterling-Kwan-%E2%80%90-Personal-Planning-and-Progress) |
-| Aishwarya Manivannan | Tracker | [Link] |
+| Aishwarya Manivannan | Tracker | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Aishwarya-Manivannan-%E2%80%90-Personal-Planning-and-Progress) |
 | Rushil Petrus | GitHub Expert | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Rushil-Petrus-%E2%80%93-Personal-Planning-and-Progress-Page) |
 
 ---
