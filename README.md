@@ -11,6 +11,6 @@ README. Then try checking it in.
 5. Each then update your local version and make changes to content by
 other people and try checking that it. (This should cause conflicts.)
 6. Use the resources for the technical side of getting a single version of the
-README that all of you agree on.
+README that all of you agree on
 7. Discuss how the group will split work and aims for role co-ordination to
 reduce needless conflict.
