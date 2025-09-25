@@ -68,7 +68,7 @@ Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit u
 - Planning effectiveness  
 - Adaptation and backup behaviour  
 - Mutual performance monitoring  
-- Closed-loop communication  
+- Closed-loop communications
 - Critique of product notebook (literate programming, results quality, presentation)
 
 ---
