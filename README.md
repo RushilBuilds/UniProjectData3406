@@ -34,4 +34,7 @@
     </tr>
     <tr>
       <td>Checkpoint2-NiharikaChomal.pdf</td>
-      <td>PDF export of the CP2 notebook for subm
+      <td>PDF export of the CP2 notebook for submission/quick viewing</td>
+    </tr>
+  </tbody>
+</table>
