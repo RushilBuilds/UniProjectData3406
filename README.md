@@ -3,6 +3,9 @@
 This branch contains all **individual contributions** for **Assignment 2**.
 
 ---
+## Link to Wiki Page: [Access Here](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Niharika-Chomal%E2%80%90-Personal-Planning-and-Progress-Page)  
+
+---
 
 ## Folder Structure:
 
