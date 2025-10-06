@@ -1,10 +1,10 @@
-# 🌿 Branch: **Niharika**
+# 🌸 Branch: **Niharika**
 
 This branch contains all **individual contributions** for **Assignment 2**.
 
 ---
 
-## 📂 Folder Structure
+## Folder Structure:
 
 ### `Niharika_Individual_Checkpoints`
 | Checkpoint | File(s) | Description |
