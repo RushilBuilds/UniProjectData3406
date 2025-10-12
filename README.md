@@ -13,6 +13,7 @@ This branch contains all **individual contributions** for **Assignment 2**.
 |:----------:|:--------|:------------|
 | **Checkpoint 1 – EDA** | `Checkpoint1-NiharikaChomal-EDA.ipynb` | Main Jupyter Notebook – *Exploratory Data Analysis* |
 |  | `Checkpoint1-NiharikaChomal-EDA.pdf` | PDF export of the notebook |
-| **Checkpoint 2 – Visual Analysis** | `Checkpoint2-NiharikaChomal.pdf` | PDF export of the notebook – *Visual Analysis* |
+| **Checkpoint 1 – EDA** | `Checkpoint2-NiharikaChomal-EDA.ipynb` | Main Jupyter Notebook – *Visual Analysis* |
+|  | `Checkpoint2-NiharikaChomal-EDA.pdf` | PDF export of the notebook |
 
 ---
