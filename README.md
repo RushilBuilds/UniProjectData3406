@@ -80,6 +80,20 @@ Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit u
 Notebook performs all steps from data cleaning, exploration, analysis, and visualization to answering the driving question.  
 Includes literate programming, clear headings, reusable functions, and documented assumptions.
 
+**Goals:**
+The goal of the product notebook is to deliver a clean, well-documented analysis pipeline—from raw FitBit data through cleaning, transformation, and feature engineering to final results and visualisation.
+
+The driving probolem will be tackled by using descriptive statistics, comparative analyses, and graphical summaries.
+This will include literate programming practices—using headings, concise markdown explanation blocks, and modular code so others can read and reproduce findings efficiently. Ensuring all figures and tables have clear labels, legends, and brief explanations directing attention to relevant findings. Summarised final results with direct commentary relating outcomes to the driving problem, supported by quantitative and visual evidence. Maintain ethical standards and data privacy in handling participant data by deidentifying and explicitly state data limitations, accuracy, and uncertainties arising during analysis.
+
+**Data Description:**
+The raw dataset originates from 3 csv files provided (dailysteps_merged.csv, hourlysteps_Merged.csv and minutesteps_merged.csv). Each representing different time durations for the participants step data.
+
+dailysteps_merged.csv: Each row in the file represents a single day of activity for one individual, and contains three columns; Id for the participant identifier, ActivityDay for the specific calendar date in YYYY-MM-DD format, and StepTotal which records the total number of steps taken by that participant on the given day. This structure supports a straightforward analysis of overall daily activity patterns and enables comparison of step counts across different days and individuals.
+
+hourlysteps_merged.csv: Each row consists of the participant Id , an ActivityHour column marking the start time of the hour (formatted as YYYY-MM-DD HH:MM:SS AM/PM ), and a  StepTotal column that accumulates the number of steps taken during that specific hour. This granularity is particularly useful for uncovering trends in intraday activity such as periods of heightened or reduced movement or for mapping step counts to potential sleep/wake or late-night hours.
+
+minutesteps_merged.csv: Each row includes the participant Id and the date for the record, followed by 60 columns—one for each minute of a 24-hour period—where each column contains the step count recorded at that precise minute. This exceptionally detailed dataset supports fine-grained behavioural analysis and allows for the detection of subtle variations in activity, such as those that might be linked to specific sleep or wake intervals, or late-night movements.
 ---
 
 ## Product Notebook Results
