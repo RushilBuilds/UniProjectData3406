@@ -94,6 +94,7 @@ dailysteps_merged.csv: Each row in the file represents a single day of activity 
 hourlysteps_merged.csv: Each row consists of the participant Id , an ActivityHour column marking the start time of the hour (formatted as YYYY-MM-DD HH:MM:SS AM/PM ), and a  StepTotal column that accumulates the number of steps taken during that specific hour. This granularity is particularly useful for uncovering trends in intraday activity such as periods of heightened or reduced movement or for mapping step counts to potential sleep/wake or late-night hours.
 
 minutesteps_merged.csv: Each row includes the participant Id and the date for the record, followed by 60 columns—one for each minute of a 24-hour period—where each column contains the step count recorded at that precise minute. This exceptionally detailed dataset supports fine-grained behavioural analysis and allows for the detection of subtle variations in activity, such as those that might be linked to specific sleep or wake intervals, or late-night movements.
+
 ---
 
 ## Product Notebook Results
