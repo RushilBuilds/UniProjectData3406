@@ -42,15 +42,6 @@ Our group analyses such data through **notebooks and visualizations** to answer 
 Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit users submitting minute-level data. Variation exists due to device types and individual tracking habits.
 
 ---
-
-## **Ethical Analysis**
-
-The full ethical analysis is documented in the wiki:
-
-> **See:** *Ethical Analysis*  
-**Link:** [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/ETHICAL-ANALYSIS)
-
- ---
  
 ## **Ethical Analysis**
 
@@ -58,14 +49,46 @@ The full ethical analysis is documented in the wiki:
 
 **Link:** [Ethical Analysis](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/ETHICAL-ANALYSIS)
 
+**Includes:**
+
+**1. Stakeholder Analysis**  
+- Identification of two key stakeholders.  
+- For each stakeholder: description, relevance, benefits, and risks.
+
+**2. Data Characterisation**  
+- High-level dataset description with an example and justification.  
+- Number of individuals and extent of data available per individual.  
+- Resolution, accuracy, uncertainty, and completeness.
+
+**3. Data Ownership, Access, and Privacy**  
+- Summary of data access and storage responsibilities.  
+- Ethical implications for use.
+
+**4. Suitability of Data for the Driving Question**  
+- Discussion of how well the dataset can answer the research question.  
+- Impact of conclusions on stakeholder groups.
+  
 ---
 
 ## **Use of Issues and Wiki for Group Processes**
 
-> Documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
+> This is our documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
 
 **Link:** [Team Contributions and Work Allocation (CREATE WIKI PAGE)](LINK HERE)  
 **Link:** [Meeting Minutes (Weeks 7–12)](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES))
+
+**It shows:**
+
+- Individual contributions with links to relevant Issues and commits.
+- Weekly meeting documentation including:
+  - Attendance
+  - Scrum reports (work done, planned, challenges)
+  - Discussion points and decisions
+  - Agreement sign-off by all members
+- Systematic use of GitHub Issues to:
+  - Allocate and track tasks
+  - Log progress and task completion with evidence
+  - Ensure alignment with weekly goals
 
 ---
 
@@ -74,7 +97,22 @@ The full ethical analysis is documented in the wiki:
 > The group reflection report addresses how the group functioned and evaluates the final product notebook.
 
 **Link:** [Group Reflection Report](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/GROUP-REFLECTION-ON-GROUP-PROCESSES-AND-PRODUCT-NOTEBOOK)
- 
+
+**This reflection includes:**
+
+- Planning effectiveness
+- Back-up behaviour
+- Adaptation to feedback and changing circumstances
+- Mutual performance monitoring
+- Closed-loop communication supported by minutes and Issues
+- Individual team reflections
+
+It also critiques the Product Notebook in terms of:
+
+- Literate programming clarity
+- Quality and validity of results
+- Understandability, supported by think-aloud observations
+
 ---
 
 ## **Product Notebook Code**
