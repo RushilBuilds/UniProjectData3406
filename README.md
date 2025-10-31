@@ -1,6 +1,6 @@
 # **ASSIGNMENT 2**
 
-## **Driving Problem**
+## [ 1 ] ❖ **Driving Problem**
 
 > **Research Question:**  
 Do individuals show variation in their activity levels depending on their sleep/wake times or late-night activity?
@@ -23,7 +23,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 ---
  
-## **Ethical Analysis**
+## [ 2 ] ❖ **Ethical Analysis**
 
 > This section is documented in detail in the wiki, including stakeholders, data characteristics, and ethical considerations.
 
@@ -50,7 +50,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
   
 ---
 
-## **Use of Issues and Wiki for Group Processes**
+## [ 3 ] ❖ **Use of Issues and Wiki for Group Processes**
 
 > This is our documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
 
@@ -72,7 +72,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 ---
 
-## **Group Reflection on Group Processes and Product Notebook**
+## [ 4 ] ❖ **Group Reflection on Group Processes and Product Notebook**
 
 > The group reflection report addresses how the group functioned and evaluates the final product notebook.
 
@@ -95,7 +95,7 @@ It also critiques the Product Notebook in terms of:
 
 ---
 
-## **Product Notebook Code**
+## [ 5 ] ❖ **Product Notebook Code**
 
 > The Product Notebook contains the final, polished analysis and results.
 
@@ -103,7 +103,7 @@ It also critiques the Product Notebook in terms of:
 
 ---
 
-## **Product Notebook Results and Answering the Driving Question**
+## [ 6 ] ❖ **Product Notebook Results and Answering the Driving Question**
 
 This section summarises:
 
@@ -115,15 +115,3 @@ This section summarises:
 The full reasoning and final answer are presented in the Product Notebook.
 
 ---
-
-## Dataset
-**Source:** Fitbit Fitness Tracker Data (Kaggle, CC0: Public Domain)  
-
-**Files used:**  
-- `dailySteps_merged.csv` – Daily step counts  
-- `hourlySteps_merged.csv` – Hourly step counts  
-- `minuteStepsWide_merged.csv` – Minute-level step counts  
-
-**Dataset Description:**  
-Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit users submitting minute-level data. Variation exists due to device types and individual tracking habits.
-
