@@ -2,11 +2,11 @@
 
 ## **Driving Problem**
 
-> **Research Question:**  
-Do individuals show variation in their activity levels depending on their sleep/wake times or late-night activity?
+**Research Question:**  
+> Do individuals show variation in their activity levels depending on their sleep/wake times or late-night activity?
 
-> **Why This Matters:**  
-Understanding variations in daily activity in relation to sleep patterns can provide insights into overall health, behavioural routines, and potential lifestyle improvements.
+**Why This Matters:**  
+> Understanding variations in daily activity in relation to sleep patterns can provide insights into overall health, behavioural routines, and potential lifestyle improvements.
 
 ---
 
