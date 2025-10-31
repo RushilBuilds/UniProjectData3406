@@ -21,6 +21,15 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 | Aishwarya Manivannan | Manager, Ed tracker | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Aishwarya-Manivannan-%E2%80%90-Personal-Planning-and-Progress) |
 | Rushil Petrus | GitHub Expert,  Aesthetics analyst| [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Rushil-Petrus-%E2%80%93-Personal-Planning-and-Progress-Page) |
 
+| **Team Member** | **Roles & Responsibilities** | **Personal Progress Page** |
+|---|---|---|
+| **Tanvi Bangar** | • Tracker  <br> • Notetaker | [Personal Planning & Progress](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Tanvi-Bangar-%E2%80%90-Personal-Planning-and-Progress) |
+| **Niharika Chomal** | • README Coordinator  <br> • Requirements Checker | [Personal Planning & Progress](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Niharika-Chomal%E2%80%90-Personal-Planning-and-Progress-Page) |
+| **Aadhya Gulati** | • Ethics Analyst  <br> • Doom Sayer | [Personal Planning & Progress](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Aadhya-Gulati-%E2%80%90-Personal-Planning-and-Progress) |
+| **Sterling Kwan** | • Code Reviewer  <br> • Product Notebook Coordinator | [Personal Planning & Progress](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Sterling-Kwan-%E2%80%90-Personal-Planning-and-Progress) |
+| **Aishwarya Manivannan** | • Manager  <br> • Ed Tracker | [Personal Planning & Progress](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Aishwarya-Manivannan-%E2%80%90-Personal-Planning-and-Progress) |
+| **Rushil Petrus** | • GitHub Expert  <br> • Aesthetics Analyst | [Personal Planning & Progress](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Rushil-Petrus-%E2%80%93-Personal-Planning-and-Progress-Page) |
+
 ---
  
 ## [ 2 ] ❖ **Ethical Analysis**
