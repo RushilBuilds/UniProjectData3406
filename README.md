@@ -54,12 +54,18 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 > Documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
 
-**Link:** [Team Contributions and Work Allocation](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/CONTRIBUTIONS-AND-WORK-ALLOCATION)  
-**Link:** [Meeting Minutes (Weeks 7–12)](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES))
+**Link:** [Member Work Summary](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/CONTRIBUTIONS-AND-WORK-ALLOCATION) 
+
+**This page includes:**
+
+- A summary of each team member’s contributions.
+- Links to relevant GitHub Issues, code commits, and wiki pages.
+
+
+**Link:** [Meeting Minutes](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES))
 
 **It shows:**
 
-- Individual contributions with links to relevant Issues and commits.
 - Weekly meeting documentation including:
   - Attendance
   - Scrum reports (work done, planned, challenges)
@@ -68,8 +74,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 - Systematic use of GitHub Issues to:
   - Allocate and track tasks
   - Log progress and task completion with evidence
-  - Ensure alignment with weekly goals
-
+  
 ---
 
 ## [ 4 ] ❖ **Group Reflection on Group Processes and Product Notebook**
