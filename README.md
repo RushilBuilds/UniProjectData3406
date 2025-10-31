@@ -1,12 +1,16 @@
-# Assignment 2
+# **ASSIGNMENT 2**
 
-## Driving Problem
-**Question:** Do they show variation in activity levels depending on their sleep/wake times or late-night activity?  
-**Importance:** Understanding variations in activity helps relate daily behavior to sleep patterns and overall health insights.
+## **Driving Problem**
+
+> **Research Question:**  
+Do individuals show variation in their activity levels depending on their sleep/wake times or late-night activity?
+
+> **Why This Matters:**  
+Understanding variations in daily activity in relation to sleep patterns can provide insights into overall health, behavioural routines, and potential lifestyle improvements.
 
 ---
 
-## Team Members, Roles, and Wiki Pages
+## **Team Members, Roles, and Personal Progress Pages**
 
 | Name | Role | Personal Wiki Page |
 |------|------|------------------|
