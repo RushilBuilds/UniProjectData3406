@@ -10,7 +10,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 ---
 
-## **Team Members, Roles, and Personal Progress Pages**
+## **Our Team, Roles, and Personal Progress Pages**
 
 | Name | Role | Personal Wiki Page |
 |------|------|------------------|
