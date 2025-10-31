@@ -22,26 +22,6 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 | Rushil Petrus | GitHub Expert,  Aesthetics analyst| [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Rushil-Petrus-%E2%80%93-Personal-Planning-and-Progress-Page) |
 
 ---
-
-## Overview and Motivation
-Personal informatics uses individual data from wearable devices (smartwatch, Fitbit, smartphone) to gain insights into physical activity and inactivity.  
-These insights are valuable for **long-term health and wellness** and can also reveal **patterns across a group of people**.  
-Our group analyses such data through **notebooks and visualizations** to answer the driving problem.
-
----
-
-## Dataset
-**Source:** Fitbit Fitness Tracker Data (Kaggle, CC0: Public Domain)  
-
-**Files used:**  
-- `dailySteps_merged.csv` – Daily step counts  
-- `hourlySteps_merged.csv` – Hourly step counts  
-- `minuteStepsWide_merged.csv` – Minute-level step counts  
-
-**Dataset Description:**  
-Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit users submitting minute-level data. Variation exists due to device types and individual tracking habits.
-
----
  
 ## **Ethical Analysis**
 
@@ -74,7 +54,7 @@ Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit u
 
 > This is our documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
 
-**Link:** [Team Contributions and Work Allocation (CREATE WIKI PAGE)](LINK HERE)  
+**Link:** [Team Contributions and Work Allocation](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/CONTRIBUTIONS-AND-WORK-ALLOCATION)  
 **Link:** [Meeting Minutes (Weeks 7–12)](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES))
 
 **It shows:**
@@ -135,3 +115,15 @@ This section summarises:
 The full reasoning and final answer are presented in the Product Notebook.
 
 ---
+
+## Dataset
+**Source:** Fitbit Fitness Tracker Data (Kaggle, CC0: Public Domain)  
+
+**Files used:**  
+- `dailySteps_merged.csv` – Daily step counts  
+- `hourlySteps_merged.csv` – Hourly step counts  
+- `minuteStepsWide_merged.csv` – Minute-level step counts  
+
+**Dataset Description:**  
+Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit users submitting minute-level data. Variation exists due to device types and individual tracking habits.
+
