@@ -2,11 +2,11 @@
 
 ## **Driving Problem**
 
-**Research Question:**  
-> Do individuals show variation in their activity levels depending on their sleep/wake times or late-night activity?
+> **Research Question:**  
+Do individuals show variation in their activity levels depending on their sleep/wake times or late-night activity?
 
-**Why This Matters:**  
-> Understanding variations in daily activity in relation to sleep patterns can provide insights into overall health, behavioural routines, and potential lifestyle improvements.
+> **Why This Matters:**  
+Understanding variations in daily activity in relation to sleep patterns can provide insights into overall health, behavioural routines, and potential lifestyle improvements.
 
 ---
 
@@ -43,58 +43,57 @@ Collected via Amazon Mechanical Turk survey (March–May 2016), with 30 Fitbit u
 
 ---
 
-## Specification / Checklist
-**Main components for this assignment:**  
-1. **README page** – Introduction, team roles, links to individual wiki pages, brief descriptions of notebooks and code.  
-2. **Ethical Analysis** – Stakeholder analysis, data characterisation, privacy considerations, problem relevance.  
-3. **Use of Issues & Wiki** – Document group processes, meeting minutes, links to issues and commits.  
-4. **Group Reflection** – Evaluate team performance, closed-loop communication, adaptations, critique of product notebook.  
-5. **Product Notebook Code** – Full analysis pipeline, literate programming, authorship statements.  
-6. **Results & Answering Driving Question** – Data cleaning, descriptive analytics, visualizations, interpretations.
+## **Ethical Analysis**
+
+The full ethical analysis is documented in the wiki:
+
+> **See:** *Ethical Analysis*  
+**Link:** [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/ETHICAL-ANALYSIS)
+
+ ---
+ 
+## **Ethical Analysis**
+
+> This section is documented in detail in the wiki, including stakeholders, data characteristics, and ethical considerations.
+
+**Link:** [Ethical Analysis](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/ETHICAL-ANALYSIS)
 
 ---
 
-## Ethical Analysis
-**Placeholder:** Link to wiki page for ethical analysis, stakeholder considerations, and data characterisation.
+## **Use of Issues and Wiki for Group Processes**
+
+> Documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
+
+**Link:** [Team Contributions and Work Allocation (CREATE WIKI PAGE)](LINK HERE)  
+**Link:** [Meeting Minutes (Weeks 7–12)](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES))
 
 ---
 
-## Use of Issues and Wiki for Group Processes
-**Placeholder:** Link to wiki pages documenting:  
-- Work completed by each team member  
-- Meeting minutes with dates, attendees, and Scrum-style updates  
-- Links to associated GitHub Issues  
+## **Group Reflection on Group Processes and Product Notebook**
+
+> The group reflection report addresses how the group functioned and evaluates the final product notebook.
+
+**Link:** [Group Reflection Report](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/GROUP-REFLECTION-ON-GROUP-PROCESSES-AND-PRODUCT-NOTEBOOK)
+ 
+---
+
+## **Product Notebook Code**
+
+> The Product Notebook contains the final, polished analysis and results.
+
+**Link:** [Product Notebook](INSERT-LINK-HERE)
 
 ---
 
-## Group Reflection
-**Placeholder:** Link to wiki page summarizing reflections on group performance:  
-- Planning effectiveness  
-- Adaptation and backup behaviour  
-- Mutual performance monitoring  
-- Closed-loop communications
-- Critique of product notebook (literate programming, results quality, presentation)
+## **Product Notebook Results and Answering the Driving Question**
 
----
+This section summarises:
 
-## Product Notebook Code
-**Link to Product Notebook(s):** [Insert URL to specific commit]  
+- Data cleaning and adherence filtering procedures.
+- Descriptive and comparative analysis methods used.
+- Interpretation of findings through tables, figures, and commentary.
+- Final conclusion addressing the driving question.
 
-**Description:**  
-Notebook performs all steps from data cleaning, exploration, analysis, and visualization to answering the driving question.  
-Includes literate programming, clear headings, reusable functions, and documented assumptions.
-
----
-
-## Product Notebook Results
-**Pipeline:** Raw data → Cleaned data → Descriptive analytics → Visualizations → Driving question analysis  
-
-**Observations & Visualizations:**  
-- Figures with clear axes, legends, and annotations  
-- Tables summarizing daily and minute-level step counts  
-- Patterns of activity variation linked to sleep/wake cycles  
-
-**Conclusion:**  
-[Placeholder for final answer to the driving problem]
+The full reasoning and final answer are presented in the Product Notebook.
 
 ---
