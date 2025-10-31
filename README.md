@@ -52,7 +52,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 ## [ 3 ] ❖ **Use of Issues and Wiki for Group Processes**
 
-> This is our documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
+> Documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
 
 **Link:** [Team Contributions and Work Allocation](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/CONTRIBUTIONS-AND-WORK-ALLOCATION)  
 **Link:** [Meeting Minutes (Weeks 7–12)](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES))
