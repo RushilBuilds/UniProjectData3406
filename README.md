@@ -32,7 +32,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 **Includes:**
 
 **1. Stakeholder Analysis**  
-- Identification of two key stakeholders.  
+- Identification of three key stakeholders.  
 - For each stakeholder: description, relevance, benefits, and risks.
 
 **2. Data Characterisation**  
