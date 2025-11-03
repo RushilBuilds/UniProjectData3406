@@ -62,7 +62,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 - Links to relevant GitHub Issues, code commits, and wiki pages.
 
 
-**Link:** [Meeting Minutes](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES))
+**Link:** [Meeting Minutes](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/MEETING-MINUTES)
 
 **It shows:**
 
