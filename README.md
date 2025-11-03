@@ -29,7 +29,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 **Link:** [Ethical Analysis](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/ETHICAL-ANALYSIS)
 
-**Includes:**
+**This page includes:**
 
 **1. Stakeholder Analysis**  
 - Identification of three key stakeholders.  
@@ -110,7 +110,7 @@ It also critiques the Product Notebook in terms of:
 
 ## [ 6 ] ❖ **Product Notebook Results and Answering the Driving Question**
 
-This section summarises:
+**This section summarises:**
 
 - Data cleaning and adherence filtering procedures.
 - Descriptive and comparative analysis methods used.
