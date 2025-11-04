@@ -139,6 +139,7 @@ Valid days are defined as having 24 hourly records, with participants having few
 - Incomplete: days with less than 24 hourly records, indicating the fitbit tracker did not capture the entire day worth of data.
 - Non-wear: days with 24 hourly records but 0 steps, showing that the tracker was active but no step count was recorded, possibly due to device non-use.
 - Drop-outs: tracker is not active and did not feedback any steps even 0.
+
 A bar chart summarizes the distribution of valid, incomplete, non-wear, and drop-out days, highlighting adherence patterns and data gaps.
 
 An initial analysis found that although step counts match between minutes and hours files, there are notable mismatches (average difference 111 steps, standard deviation 880, and maximum 12,015) when comparing hours to daily totals, suggesting measurement or aggregation error. This finding justifies basing all subsequent analyses solely on the hourly dataset to maximize reliability and reproducibility.
@@ -151,6 +152,7 @@ Descriptive statistics, correlations, and regression analyses were utilised to e
 - Sleep and wake time
 - Consistency of sleep-wake schedule
 - Late-night activity
+
 Sleep periods are operationally defined as ≥ 4 consecutive hours between 10 pm and 10 am with ≤ 50 steps per hour, following device limitations highlighted in prior work. This was to also ensure only sleep that was conducted during the night was captured as opposed to daytime naps. 
 
 
@@ -160,6 +162,7 @@ Algebraic summaries (mean, SD, correlation coefficients) and graphical outputs w
 - Scatter plots with regression lines (Sleep duration, Sleep and wake time)
 - Bar charts with error bar (Consistency of sleep-wake schedule)
 - Combined bar chart with linked linear graph (Late night activity)
+
 Significant figures were generally kept to integers as there are no half steps and sleep/wake hours are defined by the starting 24 hour period.
 
 Overall, defining sleep periods kept graphing and algebraic summaries produced in accordance to common understanding of sleep schedule and to find correlation with other factors.
@@ -171,7 +174,7 @@ The below bar chart is part of the EDA demonstrating total number of days of dat
 ![Cleaning](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/EDA-viz.png)
 <br>
 
-Figure 2 is a regression showing a slight downward between the average sleep duration and the average daily steps. 
+Figure 2 is a regression showing a slight downward trend between the average sleep duration and the average daily steps. 
 
 ![Sleep-duration](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Duration.png)
 <br>
