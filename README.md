@@ -104,7 +104,7 @@ It also critiques the Product Notebook in terms of:
 
 > The Product Notebook contains the final, polished analysis and results.
 
-**Link:** [Product Notebook Commit](INSERT-LINK-HERE)
+**Link:** [Product Notebook Commit](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/afc0a1e6ed8d75e5e3e8d26d0500913d97caf9bc/A2.ipynb)
 
 ---
 
