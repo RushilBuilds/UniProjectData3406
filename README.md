@@ -14,12 +14,12 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 | **Team Member** | **Roles** | **Personal Progress Page** |
 |---|---|---|
-| **Aadhya Gulati** | • Ethics Analyst  <br> • Doom Sayer | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Aadhya-Gulati-%E2%80%90-Personal-Planning-and-Progress) |
-| **Aishwarya Manivannan** | • Manager  <br> • Ed Tracker | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Aishwarya-Manivannan-%E2%80%90-Personal-Planning-and-Progress) |
-| **Niharika Chomal** | • README Coordinator  <br> • Requirements Checker | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Niharika-Chomal%E2%80%90-Personal-Planning-and-Progress-Page) |
-| **Rushil Petrus** | • GitHub Expert  <br> • Aesthetics Analyst | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Rushil-Petrus-–-Personal-Planning-and-Progress-Page) |
-| **Sterling Kwan** | • Code Reviewer  <br> • Product Notebook Coordinator | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Sterling-Kwan-%E2%80%90-Personal-Planning-and-Progress) |
-| **Tanvi Bangar** | • Tracker  <br> • Notetaker | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Tanvi-Bangar-%E2%80%90-Personal-Planning-and-Progress) |
+| **Aadhya Gulati** | • Ethics Analyst  <br> • Doom Sayer | [Wiki Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Aadhya-Gulati-%E2%80%90-Personal-Planning-and-Progress) |
+| **Aishwarya Manivannan** | • Manager  <br> • Ed Tracker | [Wiki Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Aishwarya-Manivannan-%E2%80%90-Personal-Planning-and-Progress) |
+| **Niharika Chomal** | • README Coordinator  <br> • Requirements Checker | [Wiki Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Niharika-Chomal%E2%80%90-Personal-Planning-and-Progress-Page) |
+| **Rushil Petrus** | • GitHub Expert  <br> • Aesthetics Analyst | [Wiki Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Rushil-Petrus-–-Personal-Planning-and-Progress-Page) |
+| **Sterling Kwan** | • Code Reviewer  <br> • Product Notebook Coordinator | [Wiki Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Sterling-Kwan-%E2%80%90-Personal-Planning-and-Progress) |
+| **Tanvi Bangar** | • Tracker  <br> • Notetaker | [Wiki Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Tanvi-Bangar-%E2%80%90-Personal-Planning-and-Progress) |
 
 ---
  
@@ -27,7 +27,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 > This section is documented in detail in the wiki, including stakeholders, data characteristics, and ethical considerations.
 
-**Link:** [Ethical Analysis](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-4-%5D-Ethical-Analysis)
+**Link:** [Ethical Analysis wiki](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-4-%5D-Ethical-Analysis)
 
 **This page includes:**
 
@@ -54,7 +54,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 > Documentation of contributions, workflow decisions, and progress monitoring is maintained in the wiki and GitHub Issues.
 
-**Link:** [Member Work Summary](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-6-%5D-Member-Work-Summary) 
+**Link:** [Member Work Summary wiki](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-6-%5D-Member-Work-Summary) 
 
 **This page includes:**
 
@@ -62,7 +62,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 - Links to relevant GitHub Issues, code commits, and wiki pages.
 
 
-**Link:** [Meeting Minutes](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-5-%5D-Meeting-Minutes)
+**Link:** [Meeting Minutes wiki](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-5-%5D-Meeting-Minutes)
 
 **It shows:**
 
@@ -81,7 +81,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 > The group reflection report addresses how the group functioned and evaluates the final product notebook.
 
-**Link:** [Group Reflection Report](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-7-%5D-Group-Reflection-On-Group-Processes-and-Product-Notebook)
+**Link:** [Group Reflection Report wiki](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/%5B-7-%5D-Group-Reflection-On-Group-Processes-and-Product-Notebook)
 
 **This reflection includes:**
 
