@@ -119,4 +119,8 @@ It also critiques the Product Notebook in terms of:
 
 The full reasoning and final answer are presented in the Product Notebook.
 
+### Data pipeline
+
+![Flowchart](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Data-pipeline.png)
+
 ---
