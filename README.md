@@ -123,4 +123,59 @@ The full reasoning and final answer are presented in the Product Notebook.
 
 ![Flowchart](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Data-pipeline.png)
 
+**Raw data to clean data**
+
+The pipeline begins with ingestion of raw wearable fitness tracker data from three sources; daily, hourly, and minute-level step count files. Data cleaning is performed to standardise date and time formats across files and check for missing or inconsistent values and participant IDs. Aggregation and reconciliation processes ensure that step counts summarized at each time level match across files. After assessment, only the hourly dataset is retained for further analysis due to better consistency, granularity, and ability to capture relationships between sleep-wake patterns and activity.
+
+**Descriptive analytics and final presentations**
+
+The hourly data is then used to perform aggregate calculations based on our driving problem of sleep/wake patterns affecting step count. Sleep patterns are defined prior to analysis and  4 key sleep related factors are notably analysed. Visualisations using accessible colour friendly palettes with labelled axes and legends are then plotted for audience and stakeholder understanding. This was further analysed in congregation with the aggregate summaries and a conclusion based on the statistical approach and presented with findings.
+
+### Analysis 
+
+**Adherence**
+
+Valid days are defined as having 24 hourly records, with participants having fewer than 21 days of valid data excluded to balance data completeness against sample size. Days not meeting validity are grouped for visualisation as follows:
+- Incomplete: days with less than 24 hourly records, indicating the fitbit tracker did not capture the entire day worth of data.
+- Non-wear: days with 24 hourly records but 0 steps, showing that the tracker was active but no step count was recorded, possibly due to device non-use.
+- Drop-outs: tracker is not active and did not feedback any steps even 0.
+A bar chart summarizes the distribution of valid, incomplete, non-wear, and drop-out days, highlighting adherence patterns and data gaps.
+
+An initial analysis found that although step counts match between minutes and hours files, there are notable mismatches (average difference 111 steps, standard deviation 880, and maximum 12,015) when comparing hours to daily totals, suggesting measurement or aggregation error. This finding justifies basing all subsequent analyses solely on the hourly dataset to maximize reliability and reproducibility.
+
+
+**Approach**
+
+Descriptive statistics, correlations, and regression analyses were utilised to examine the effect of four key sleep-related factors on daily activity levels:
+- Sleep duration
+- Sleep and wake time
+- Consistency of sleep-wake schedule
+- Late-night activity
+Sleep periods are operationally defined as ≥ 4 consecutive hours between 10 pm and 10 am with ≤ 50 steps per hour, following device limitations highlighted in prior work. This was to also ensure only sleep that was conducted during the night was captured as opposed to daytime naps. 
+
+
+**Use of algebra, tables and graphics with appropriate significant figures**
+
+Algebraic summaries (mean, SD, correlation coefficients) and graphical outputs with labelled axes/legends are combined to elucidate patterns of the 4 above mentioned factors.
+- Scatter plots with regression lines (Sleep duration, Sleep and wake time)
+- Bar charts with error bar (Consistency of sleep-wake schedule)
+- Combined bar chart with linked linear graph (Late night activity)
+Significant figures were generally kept to integers as there are no half steps and sleep/wake hours are defined by the starting 24 hour period.
+
+Overall, defining sleep periods kept graphing and algebraic summaries produced in accordance to common understanding of sleep schedule and to find correlation with other factors.
+
+**All figures**
+
+![Cleaning](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/EDA-viz.png)
+![Sleep-duration](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Duration.png)
+![Sleep/wake times](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Sleep-wake-times.png)
+![Sleep consistency](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Sleep-consistency.png)
+![Late night activity](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Late-night-activity.png)
+
+**Results Explanation & Commentary**
+The analysis found only weak and variable associations between sleep duration, sleep-wake times, and daily step counts. Longer sleep was linked to slightly lower activity, but not enough to imply causation. Earlier and more consistent sleep-wake schedules showed minor trends toward higher step counts but were confounded by individual variability and sample limitations. Critically, late-night activity did not meaningfully predict next-day steps.
+
+**Final Statement on the Driving Question**
+Variation in sleep timing alone does not strongly predict daily activity levels. Maintaining a regular and consistent sleep routine appears more supportive of sustained movement, offering a partial answer to the question. These findings suggest guidance on lifestyle adjustments should focus more on consistency rather than specific sleep-wake times or restricting late-night activity.
+
 ---
