@@ -104,7 +104,7 @@ It also critiques the Product Notebook in terms of:
 
 > The Product Notebook contains the final, polished analysis and results.
 
-**Link:** [Product Notebook](INSERT-LINK-HERE)
+**Link:** [Product Notebook Commit](INSERT-LINK-HERE)
 
 ---
 
