@@ -167,22 +167,27 @@ Overall, defining sleep periods kept graphing and algebraic summaries produced i
 **All figures**
 
 The below bar chart is part of the EDA demonstrating total number of days of data per participant and then segregating based on our definitions of valid vs invalid data. According to this we complete our final data cleaning.
+
 ![Cleaning](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/EDA-viz.png)
 <br>
 
 Figure 2 is a regression showing a slight downward between the average sleep duration and the average daily steps. 
+
 ![Sleep-duration](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/blob/main/Supporting-files/Duration.png)
 <br>
 
-Figure 3a and 3b both demonstrate regression plots for wake and sleep times respectively vs the average daily steps taken by all participants. Neither show strong correlations
+Figure 3a and 3b both demonstrate regression plots for wake and sleep times respectively vs the average daily steps taken by all participants. Neither show strong correlations.
+
 ![Sleep/wake times]()
 <br>
 
-Figure 4 shows a bar chart with each bar having participants categorised in 3 types of daily sleep consistencies vs the average daily steps to analyse the relationship between the two. While there is a relationship with higher sleep consistency showing higher activity levels, the variability between the averages also seems to be high. 
+Figure 4 shows a bar chart with each bar having participants categorised in 3 types of daily sleep consistencies vs the average daily steps to analyse the relationship between the two. While there is a relationship with higher sleep consistency showing higher activity levels, the variability between the averages also seems to be high.
+
 ![Sleep consistency]()
 <br>
 
 Figure 5 shows a 2 sided plot with a linked bar chart and line graph, comparing average late night activity with average daily steps per participant. There is no clear correlation between the two.
+
 ![Late night activity]()
 
 **Results Explanation & Commentary**
