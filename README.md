@@ -14,7 +14,7 @@ Understanding variations in daily activity in relation to sleep patterns can pro
 
 | **Team Member** | **Roles** | **Personal Progress Page** |
 |---|---|---|
-| **Aadhya Gulati** | • Ethics Analyst  <br> • Doom Sayer | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Aadhya-Gulati-%E2%80%90-Personal-Planning-and-Progress) |
+| **Aadhya Gulati** | • Ethics Analyst  <br> • Doom Sayer | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/●--Aadhya-Gulati-%E2%80%90-Personal-Planning-and-Progress) |
 | **Aishwarya Manivannan** | • Manager  <br> • Ed Tracker | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Aishwarya-Manivannan-%E2%80%90-Personal-Planning-and-Progress) |
 | **Niharika Chomal** | • README Coordinator  <br> • Requirements Checker | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Niharika-Chomal%E2%80%90-Personal-Planning-and-Progress-Page) |
 | **Rushil Petrus** | • GitHub Expert  <br> • Aesthetics Analyst | [Link](https://github.sydney.edu.au/rpet2272/2025-DATA3406-CC04-Group02/wiki/Rushil-Petrus-%E2%80%93-Personal-Planning-and-Progress-Page) |
